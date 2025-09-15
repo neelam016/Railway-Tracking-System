@@ -1,0 +1,6 @@
+names:
+- crack
+nc: 1
+test: C:/Users/CCC/Downloads/Railway Crack Detection.v19i.darknet/test/images
+train: C:/Users/CCC/Downloads/Railway Crack Detection.v19i.darknet/train/images
+val: C:/Users/CCC/Downloads/Railway Crack Detection.v19i.darknet/valid/images
